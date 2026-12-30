@@ -30732,6 +30732,78 @@
   "serviceCode": "NSS",
   "code": "null",
   "path": ""
-} 
+},
+{
+  "id": 4724,
+  "name": "Create Contractor REST",
+  "url": "/services/EGF/rest/contractor/_create",
+  "displayName": "Create Contractor REST",
+  "orderNumber": 1,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "FinanceMaster",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4725,
+  "name": "Search Contractor REST",
+  "url": "/services/EGF/rest/contractor/_search",
+  "displayName": "Search Contractor REST",
+  "orderNumber": 1,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "FinanceMaster",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4726,
+  "name": "Update Contractor REST",
+  "url": "/services/EGF/rest/contractor/_update",
+  "displayName": "Update Contractor REST",
+  "orderNumber": 1,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "FinanceMaster",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4727,
+  "name": "Create Supplier REST",
+  "url": "/services/EGF/rest/supplier/_create",
+  "displayName": "Create Supplier REST",
+  "orderNumber": 1,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "FinanceMaster",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4728,
+  "name": "Search Supplier REST",
+  "url": "/services/EGF/rest/supplier/_search",
+  "displayName": "Search Supplier REST",
+  "orderNumber": 1,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "FinanceMaster",
+  "code": "null",
+  "path": ""
+},
+{
+  "id": 4729,
+  "name": "Update Supplier REST",
+  "url": "/services/EGF/rest/supplier/_update",
+  "displayName": "Update Supplier REST",
+  "orderNumber": 1,
+  "parentModule": "",
+  "enabled": false,
+  "serviceCode": "FinanceMaster",
+  "code": "null",
+  "path": ""
+}
 ]
 }
