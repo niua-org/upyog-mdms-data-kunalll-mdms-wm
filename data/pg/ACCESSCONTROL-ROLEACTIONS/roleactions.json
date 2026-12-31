@@ -38880,37 +38880,7 @@
   },
   {
     "rolecode": "EGF_MASTER_ADMIN",
-    "actionid": 4724,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "EGF_MASTER_ADMIN",
-    "actionid": 4725,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "EGF_MASTER_ADMIN",
-    "actionid": 4726,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "EGF_MASTER_ADMIN",
-    "actionid": 4727,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "EGF_MASTER_ADMIN",
-    "actionid": 4728,
-    "actioncode": "",
-    "tenantId": "pg"
-  },
-  {
-    "rolecode": "EGF_MASTER_ADMIN",
-    "actionid": 4729,
+    "actionid": 4746,
     "actioncode": "",
     "tenantId": "pg"
   },
