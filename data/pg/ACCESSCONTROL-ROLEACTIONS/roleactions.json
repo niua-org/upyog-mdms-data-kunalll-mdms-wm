@@ -39009,6 +39009,12 @@
       "actionid": 4759,
       "actioncode": "",
       "tenantId": "pg"
+    },
+    {
+      "rolecode": "EGF_MASTER_APPROVER",
+      "actionid": 2899,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }

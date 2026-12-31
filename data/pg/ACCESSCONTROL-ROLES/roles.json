@@ -1176,6 +1176,11 @@
       "code": "ND_INGEST_MONITOR",
       "name": "ND_INGEST_MONITOR",
       "description": "Allows users to view ingestion summaries, ingestion call details, daily coverage and ULB-wise ingestion data"
+    },
+    {
+      "code": "EGF_MASTER_APPROVER",
+      "name": "Finance Master Approver",
+      "description": "One who can approve a contractor/supplier"
     }
   ]
 }
