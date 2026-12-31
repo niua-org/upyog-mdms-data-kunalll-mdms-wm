@@ -38877,6 +38877,30 @@
     "rolecode": "ND_INGEST_MONITOR",
     "actionid": 4745,
     "tenantId": "pg"
-  }
+  },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 2155,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 2155,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 2155,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_VIEWER",
+      "actionid": 2155,
+      "actioncode": "",
+      "tenantId": "pg"
+    }
   ]
 }
